@@ -2,7 +2,7 @@
 
 Interactive Power BI dashboard analyzing data job demand, required skills, and salary trends.
 
-<img width="1361" height="691" alt="Data Roles" src="https://github.com/user-attachments/assets/ad9f69cd-3fa7-488d-8a0c-54ef8722fb11" />
+<img width="1265" height="668" alt="Data Roles" src="https://github.com/user-attachments/assets/d15e2046-e567-4b0d-bf14-b0d303560bb7" />
 
 ## Dashboard Preview
 
