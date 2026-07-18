@@ -6,9 +6,7 @@ Interactive Power BI dashboard analyzing data job demand, required skills, and s
 
 ## Dashboard Preview
 
-<p align="center">
-  <img src="Data Roles.png" width="900">
-</p>
+![Dashboard](Data Roles.png)
 
 ## Features
 
